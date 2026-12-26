@@ -1,0 +1,11 @@
+WILDFORGE - Playtest Licence
+
+Copyright 2026 Paul-Steel-Balls. All rights reserved.
+
+You may download and play this build for personal, non-commercial playtesting. You may not sell it, modify it, reverse engineer it, or pull out and reuse any of its files.
+
+This game is provided "as is", with no warranty of any kind. To the fullest extent the law allows, the author and Epic Games, Inc. disclaim all representations, warranties, conditions and liabilities related to this game and to the Unreal Engine technology inside it.
+
+WILDFORGE uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.

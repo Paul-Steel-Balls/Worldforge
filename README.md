@@ -41,3 +41,5 @@ That's all. Click once on the title and you are playing. Press **Esc twice** to 
 4. Reach the tenth generation to become a legend.
 
 ![Creatures up close](download/creatures.png)
+
+Free to download and play for personal playtesting. See [LICENSE.txt](LICENSE.txt) for the terms.
